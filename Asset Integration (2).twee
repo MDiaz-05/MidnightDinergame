@@ -1,0 +1,667 @@
+:: StoryTitle
+Asset Integration
+
+
+:: StoryData
+{
+  "ifid": "2189884F-DF07-42CC-B40C-90AA1D40B49E",
+  "format": "Harlowe",
+  "format-version": "3.3.9",
+  "start": "Start",
+  "tag-colors": {
+    "footer": "purple",
+    "header": "blue",
+    "foot-menu": "blue",
+    "Typewriter": "red"
+  },
+  "zoom": 1
+}
+
+
+:: Accept her hand {"position":"1000,725","size":"100,100"}
+I accepted her hand. Her claws dug a slightly  into my skin, but her hands were warm and pretty soft. It was weir how human her raands looked...relatively. Along he trail of her arm I could see a few feathers sticking out, alongside some freckles. She looks surreal. Everything about this place did. 
+
+“Are you alright, hun? Looks like that storm really got ahold of you. Let's go grab you a seat."
+
+Her voice was calming and filled with a distinct southern charm. She gave me a gentle pat on the back and led me to my seat; on her uniform I could see a name tag reading “Delilah”. 
+
+She kept geesturing her arm and hands for me to sit in the booth. Her eyes spaarkled as she gestured, the area felt welcoming and inviting.  Maybe.. there's something good that comes from this.
+
+[[Go to the booth.]]
+
+
+:: Are you ready to place your order? {"position":"875,1025","size":"100,100"}
+
+
+
+:: Call out for a response. {"position":"1300,500","size":"100,100"}
+
+
+
+:: Continue to walk around. {"position":"1100,525","size":"100,100"}
+My soaking, wet jacket set a shiver done my spine. I took it off my arms trying to rub my arms dry as I walked towards the booth in the back. 
+
+My teeth chattered. 
+
+“I hate being wet. It makes me feel like a drowned ra -”
+
+''TTHHHUDDDDD''
+
+	“Owww…What the-”
+    
+	As I rubbed my back, I looked up to see what… who I bumped into. It was a waitress. Although, not to sound rude, she looked rather odd. She was a tall woman, roughly around six foot tall. She had the typical 50s-diner getup. Except… she had the head of an owl with these bright red glasses balancing on her beak. Her hair was short and messy, her bangs almost reminding me of her bird’s nest.
+    
+   Her large beady, black eyes were just staring at me. It felt like (live:1s)[(stop:) |Answer>[the void was(live: 1.5s)[(stop:)(if: $Void is true)[](else:)[(replace: "the void was ")[the night sky was(live: 1.5s)[(stop:)(if: $NightSky is true)[](else:)[(replace: "the night sky was")[I could see myself(live: 1.5s)[(stop:)(if: $Self is true)[](else:)[(rerun: ?Answer)]]]]]]]]]]  staring back at me." 
+
+{
+(Click-replace: "the void was")[the void was (set: $Void to true)] (Click-replace: "the night sky was")[the night sky was (set: $NightSky to true)] (Click-replace: "I could see myself")[I could see myself (set: $Self to true)]
+} 
+
+
+It was a bit of a sublime feeling and yet I could only [[stay.]]
+
+
+:: Credits {"position":"850,175","size":"100,100"}
+
+
+
+:: Dream Scene 2 {"position":"1275,325","size":"100,100"}
+Cold droplets of rain landed in my palm.
+
+One. Two. One. Two. 
+
+Then the droplets grew heavier and quicker, until the rain was hammering against my skin
+
+(text-style:"rumble")[//''BBBBBOOOOOOMMMM M ''//]
+
+The large flash of lighting covered the sky. The bright light hit my face.
+
+My hair began to stick to my face, my clothes starting to feel like weights. 
+
+"Shit."
+
+I looked down at my shoes and saw the rain filling up my boots. As I looked back up the lights glowing from the diner started to call my name. As I walked closer to the Diner the dread from my shoulder disapeaared and instead was filled with comfort. 
+
+//Clang-Dong//
+
+When I walked in the air was filled with the scents of coffee, cigarettes and fries. On the yellow-stained walls were photos and dusty records.
+
+
+As I kept stepping further into the diner my feet stomped on the checkered floor as music from the jukebox played in the back, occasionally making errors and random noises during songs.  As I glanced around, I couldn’t see anyone in the diner, no customers, no chef, not a server. 
+
+[[Continue to walk around.]]
+[[Call out for a response.]]
+
+
+:: Dream Scene1 {"position":"1125,250","size":"100,100"}
+(text-style:"sway")[//WWWWWOOOOOOSSSHHHHHH//]
+
+	I felt the cold, hard breeze of cars passing by me.  As my eyes slowly opened, I realized I was no longer in my room. In fact, I didn’t know where I was. I turned my face from left to right. There wasn’t much to look at, only a forest full of pine trees, a night sky full of stars, an empty road and some rocks leading to the ocean here in the middle of the night. 
+    
+
+    Sitting in the middle was a diner. It had a big, glowing sign with red lettering. I took a few steps closer and squinted to read what it said.  It read “Midnight- Rockin Diner”. 
+    
+    
+    <img src= "https://github.com/MDiaz-05/MidnightDinergame/blob/main/midnightdineroutside.png?raw=true" style="width: 700px; height: 700;">
+    
+“How peculiar” I said as my voice filled the vast, growing emptiness of the night. 
+
+(text-style:"blink")[''DRIP DRIP DRIP'']
+
+
+[[I lifted my hand up...->Dream Scene 2]]
+
+
+:: Ending 1 {"position":"300,400","size":"200,200"}
+My body presses against the cold glass door, your weight swinging it open and sending you tumbling onto the ground outside.
+
+//''SPLAT!''// 
+
+Muddy water soaks into my back and legs. As the heavy door swings shut behind me, I caught a final glimpse of Delilah screaming through the glass.
+
+"STAYSTAYSTAYSTAYSTAYSTAAAA----"
+
+
+Before she can finish, her voice fades into static—and the world dissolves into blinding white.
+
+//''GASP''//
+
+
+ "What was that?"
+ 
+
+Even though the dream started off cozy, something in your gut told you not to linger—or maybe you just weren't ready to face that familiar persona yet. Still, you can't help but wonder what would have happened if you had actually ordered something and stayed.
+
+
+
+Congrats on reaching ending 1, when youb leave the diner too soon..
+
+
+[[Want to play again?->Start]]
+
+
+:: Footer [footer] {"position":"250,900","size":"100,100"}
+<tw-footer>(display:"Game Title")(display:"Navigation")(display:"Menu")</tw-footer><!--
+	If you don't want the players to have a undo/redo option, just remove the middle (display:)
+	The code below is so the Footer is actually separate from the tw-passage element. DO NOT REMOVE THIS SCRIPT!!!!!!
+--><script>$('tw-footer').insertAfter('tw-passage');</script>
+
+
+:: Game Title [foot-menu] {"position":"350,900","size":"100,100"}
+<div id="title">//Midnight Diner-Test Code//</div>
+
+
+:: Go to the booth. {"position":"850,850","size":"100,100"}
+You take s seat in the cold leather booth, my body shaking from the wet clothes on my back. I kept rubbing my hands together hoping for a bit of warmth. 
+
+As I looked back up at Delilah's large beady, black eyes stared at me. In her right hand was a notepad, she tilted her head ever so slightly. It was uncanny how animated she was. 
+
+Then sliding in front of me was a cup of tea, except..I don't know where she got it from. There was no tray, no pouring of water in sight. In fact  the more I thought about it...I could not hear the jukebox playing music anymore. The tea just appeared. 
+
+"Anyways, let me reintroduce myself honey. Hi, my name is Deliliah and welcome to The Midnight Rockin' Diner and I'll be taking your order today. Here's our menu and a cup of tea to keep you warmed up. It's bad outside. So stay here, I can make it worthwhile."
+
+Right when I looked at the menu she disppeared, it's not like she walked away. She just vanished.  The menu was only a page. I could only make out like three items. It was worn down with frail edges and stained with coffee rings. 
+
+[[Are you ready to place your order?]]
+
+
+:: Intro\  {"position":"550,200","size":"100,100"}
+Hi there, this game is made using twine! In order to play click on (link-reveal:"certain bold  words.")   [ It's a fun way to interact with fiction or you're just too lazy to fully code a visual novel like me. Well that is a lie because I coded a good amount of this...so I'm not THAT lazy.] 
+
+You'll just need to hover over which words you can click..hehe..
+
+Is this your first time playing a game in twine? 
+
+ (link-reveal:"yes. ")  [Well that's ok! Twine is a great where to interact with fiction. Literally like right now. There's gonna be so many things for you to click. Thanks for completeting the "how-to" section]
+ 
+(link-reveal:"No. ")  [Oh so you understand this won't take you to the next part? Let me guess you're used to this too?"]
+
+Well congrats to completeting the "how to play" section. One small thing though. We have some choices might not be words..instead something (text-colour:#c2255c)[visual]. So not all choices will be written. I'd see what else you can click and pay attention to those  (text-colour:#c2255c)[colored hints]. Who knows what happens with these images...I'd figure it out soon so we can get started with the story.
+
+<br>
+[[<img src= "https://github.com/MDiaz-05/MidnightDinergame/blob/main/Let%E2%80%99s_Play_Animation!.gif?raw=true" style="width: 700px; height: 700;"> ->opening scene1]]
+
+
+:: Leave the diner. {"position":"625,625","size":"100,100"}
+"I-I shouldn't be here...."
+
+There's a wave of tension growing over my shoulders, the hairs on my arms start to stick up. 
+
+Delilah's head shiwels towards me, her face growing more serious. Her beak almost forming a frown. 
+
+"Stay." 
+Her voice caws at me.
+She gets up and moves towards me headfirst. Her head leading the motion for her walk. 
+
+My body backs up against the door. 
+
+"You need to stay." 
+
+Delilah's voice deepens. My body is screaming to go out the door. I slowly start backing up against the door. My hand just barely reacching the handle. 
+
+And then... 
+
+//''CLANK''// 
+
+I hear something falll. 
+
+What was that? 
+
+Out of the corner of my eye I see near the juxebox someone..//familair // scurryng away into the employees only room...
+
+This is weird...why are they here...
+
+"Come on grab a seat and stay." 
+Delilah asks, yet she's no pleading, almost demanding that I do. 
+
+However, if I grab a seat will //they// come out? However, there's something off puttng about this place. 
+
+
+[[Ok, I'll grab a seat..-->Go to the booth.]]
+
+[[Leave the diner-->Ending 1]]
+
+
+:: Menu [foot-menu] {"position":"550,900","size":"100,100"}
+<div id="menu">(link-repeat:"Restart")[(restart:)]</div><!--
+
+This is just an example, you could even create your own menu and add settings/saves and so on.
+Even have a <nav> menu, with multiple options.
+
+-->
+
+
+:: NavCheck [header] {"position":"250,800","size":"100,100"}
+{(set: _past to 0)
+(set: _future to 0)
+<script>
+    _past = harlowe.State.pastLength;
+    _future = harlowe.State.futureLength;
+</script>
+<!-- 
+	The Code above is check if the Navigation Forward arrow should be a link or not. 
+	If you are not using the Navigation passage, you can also delete this passage.
+-->
+}
+
+
+:: Navigation [foot-menu] {"position":"450,900","size":"100,100"}
+<div>&emsp;(if: (history:)'s length is 0)[⮘](else:)[(icon-undo:"⮘")]&emsp;|&emsp;(if: _future > 0)[(icon-redo:"⮚")](else:)[⮚]&emsp;</div>
+
+
+:: Opening Scene2 {"position":"825,325","size":"100,100"}
+Thats right.. I do// that.// I guess it finally happening feels different depsite this being in my calender for weeks. 
+
+Huh.. I guess I never put it like that..
+
+My heart started to beat faster...
+
+(text-style:"shudder")[//''THUMP THUMP THUMP''//]
+
+"Wow big steps finally happening... yay me! Haha...ha..." 
+
+The air started to feel heavy, but not depressing… It felt warm. My heart started beating a bit faster, as the sweat started to drip from my brows. I could hear the buzzing from the ceiling fan ring into my ears. I don’t know how to explain it but there’s just this lingering sense of impending doom, like something is coming for me. I could feel the air starting to choke and weigh me down to the bed. I couldn’t breathe through my nose. 
+
+The hairs on my arms stook up, I could feel my hands start to shake as I took them out from under the blanket. 
+
+[[I need to calm down.->Opening Scene3]]
+
+
+:: Opening Scene3 {"position":"975,325","size":"100,100"}
+Let's see.. 
+
+I could look at the |Answer>[ceiling?(live: 1.5s)[(stop:)(if: $Ceiling is true)[](else:)[(replace: "ceiling?")[window?(live: 1.5s)[(stop:)(if: $Window is true)[](else:)[(replace: "window?")[blanket?(live: 1.5s)[(stop:)(if: $Blanket is true)[](else:)[(rerun: ?Answer)]]]]]]]]]..no thats stupid" 
+
+{
+(Click-replace: "ceiling?")[ceiling. (set: $Ceiling to true)] (Click-replace: "window?")[window. (set: $Window to true)] (Click-replace: "blanket?")[blanket. (set: $Blanket to true)]
+} 
+There’s nothing else to look at other than the house next to mine and a couple of dark clouds. My eyes can’t even shift focus on it without peaking at something else in this dark room. Just like that my eyes finally locked in on something in my room, the bags next ro my door and my clothes for tomorrow. 
+
+(text-style:"shudder")[//''THUMP THUMP THUMP''//]
+
+My heart started racing again but my mind started nagging at me..
+
+"What are you even doing with your life?
+
+(text-style:"shudder")[//''THUMP THUMP THUMP''//]
+
+
+"Are you sure they like you?" 
+
+(text-style:"shudder")[//''THUMP THUMP THUMP''//]
+
+"Your life isnt what it could've been." 
+
+/(text-style:"shudder")[//''THUMP THUMP THUMP''//]
+
+I shook my head hoping for the thoughts to stop, but my heart was pouding so loud I couldn’t tell if it was my heart or someone at the door. I placed my hand on my chest and tried to lay down comfortably, my head started to get dizzy. 
+
+/(text-style:"shudder")[//''THUMPTHUMPTHUMPTHUMPTHUMPTHUMPTHUMP ''//]
+And then.. 
+
+and... then...my eyes got heavy...
+
+
+[[And everything went black..->Dream Scene1]]
+
+<img src= "https://github.com/MDiaz-05/MidnightDinergame/blob/main/Blink_.gif?raw=true" style="width: 700px; height: 700;">
+
+
+:: Question her. {"position":"1200,700","size":"100,100"}
+
+
+
+:: Start {"position":"525,50","size":"100,100"}
+<h1 style="font-size: 20px; ">
+#Midnight Diner<br> <img src= "https://github.com/MDiaz-05/MidnightDinergame/blob/main/Sip_Poster_Draft-Diaz-removebg-preview.png?raw=true">
+</h1>
+<br> <center> <p style="font-size: 25px; "> A twine game brought to you by Oscar Diaz
+</center>
+<center>
+<p style="font-size: 35px; ">
+[[Start->Intro ]]
+[[Credits]]
+</p>
+</center>
+
+
+<!-- If you want to add settions or save slots, check out this page https://manonamora.itch.io/twine-harlowe-templates for the relevant template-->
+
+
+:: Stay silent. {"position":"800,600","size":"100,100"}
+... 
+
+"Erm-.. ok then. Well there's a seat right here whenever you're ready hun."
+
+She walked to the back booth and placed a menu down. 
+
+
+"Just.. grab a seat. here." her voice started to lose its southern charm and became a bit more monotone.
+
+Her face followed mine as she moved to a nearby booth and just sat on top of it. Her happy face  quickly becoming stoic. 
+
+[[Go to the booth.]] 
+[[Leave the diner.]]
+
+
+:: opening scene1 {"position":"675,325","size":"100,100"}
+"Oh my god. Can my mind just shut up already?"
+
+I keep squeezing my eyelids shut hoping I can fall asleep but nothing changes.My mind keeps buring too many unpleasant images in my head I don't wish to see.. I keep (text-colour:#c2255c)[tossing and turning my head].  Nothing helps. I pick up my phone to check the time.
+
+"This blows. It’s two in the morning right now and I must get to the (live: 1s)[(stop:) |Answer>[airport(live: 1.5s)[(stop:)(if: $Airport is true)[](else:)[(replace: "airport")[the cafe(live: 1.5s)[(stop:)(if: $Cafe is true)[](else:)[(replace: "the cafe")[the transit center(live: 1.5s)[(stop:)(if: $Transit is true)[](else:)[(rerun: ?Answer)]]]]]]]]]] by seven the latest." 
+
+{
+(Click-replace: "airport")[airport (set: $Airport to true)] (Click-replace: "the cafe")[the cafe (set: $Cafe to true)] (Click-replace: "the transit center")[the transit center (set: $Transit to true)]
+} 
+I toss my phone onto the other side of the (text-colour:#c2255c)[bed]. Of course this would happen the one time I actually need to go to bed at a decent time. 
+
+sigh..
+
+"Tomorrow is a big day for me I mean I want to be prepared I..."
+
+[[Move into my first apartment->Opening Scene2]]
+[[Go on a date->Opening Scene2]]
+[[Graduate with my degrees->Opening Scene2]]
+[[Start my new job->Opening Scene2]]
+(text-colour:#c2255c)[''Want to go to sleep.'']
+
+[[<img src= "https://github.com/MDiaz-05/MidnightDinergame/blob/main/Toss_&_Turn.gif?raw=true" style="width: 700px; height: 700;"> ->Dream Scene1]]
+
+
+:: stay. {"position":"975,525","size":"100,100"}
+“Oh dear, I’m so sorry dear. I didn’t hear you come in.” said the Owl Lady.
+
+ My eyes scanned downwards, it looked pretty human, except for some feathers sticking out of her skin. I saw her hand reaching out to help me up, however her long talons were off putting.  A lump in my throat appeared as I didn’t quite know what to say, or how to even express how confused I felt.
+ 
+ All I could do is...
+ 
+ is...
+ [[Accept her hand]]
+ [[Question her.]]
+ [[Stay silent.]]
+
+
+:: StoryScript [script]
+window.harlowe = {
+    'State': State
+}
+
+:: StoryStylesheet [stylesheet]
+/*~ ~ ~ ~ ~ ~ ~  TABLE OF CONTENTS ~ ~ ~ ~ ~ ~ ~ 
+      I - Import Font
+     II - Root
+    III - Interface
+     IV - Macros
+      V - Text Styling
+     VI - Special Pages
+    VII - Mobile sizing
+*/
+/***************************
+    IMPORT FONTS
+***************************/
+
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Antic+Slab&family=Caveat:wght@400..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Antic+Slab&family=Caveat:wght@400..700&family=Quicksand:wght@300..700&display=swap');
+
+
+
+/***************************
+    ROOT
+***************************/
+:root {
+    --bg: url("https://github.com/MDiaz-05/MidnightDinergame/blob/main/Midnight%20Diner%20--bg%20(5).png?raw=true") ;
+    --text: #212121;
+    --shadow: hsl(243, 25%, 25%);
+    --icon: #555353;
+    --grey: gray;
+    --light: #d8d4d4;
+}
+
+/***************************
+    INTERFACE
+***************************/
+html {
+    font: 30px/1  "Quicksand", sans-serif;
+}
+body {
+   background-image: var(--bg);
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+  
+    color: var(--text);
+    height: 97%;
+    font-size: 18px;
+}
+
+    /* Remove/Re-set Hard-Coded elements */
+tw-sidebar {
+    display: none;
+}
+tw-story {
+    font: unset;
+    background-color: unset;
+    color: unset;
+}
+tw-expression[name*="input"] {
+    border: unset !important;
+}
+tw-expression[name*="input"] input:focus, tw-expression[name*="input"] textarea:focus {
+    outline: none;
+}
+tw-story textarea {
+    resize: both;
+}
+
+    /* New Interface */
+tw-story {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background: var(--bg2);
+    color: var(--text);
+    box-shadow: 0 4px 8px var(--shadow);
+    width: calc(100vw - 14em);
+    max-width: 40em;
+    height: 100vh;
+    min-height: unset;
+    max-height: calc(100vh - 6em);
+    line-height: 150%;
+    margin: 1em auto;
+    padding: 2em 4em;
+    box-sizing: inherit;
+}
+
+tw-passage {
+    overflow: auto;
+    height: calc(100vh - 9em);
+    padding: 0 1em 0 0;
+    line-height: 1.75;
+}
+
+tw-footer {
+    border-top: 1px solid var(--text);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 0.5em 0 0;
+}
+#title {
+    /* Currently empty, but you could do whatever you want */
+}
+tw-icon {
+    margin: unset;
+    font-size:18px;
+}
+tw-icon[alt] {
+    opacity: 1;
+    color: var(--icon);
+}
+#menu {
+    /* Same as with #title, but you can style it if you want */
+}
+tw-dialog {
+    background: var(--bg2);
+    color: var(--text);
+    border: 1px solid #444;
+}
+
+/***************************
+    MACROS
+***************************/
+    /* Links */
+    /*Note: #menu tw-link is for the restart link, but you can separate it if you want it styled differently.*/
+tw-passage tw-link, tw-passage tw-link:visited, #menu tw-link, tw-dialog-links tw-link {
+    color: var(--text);
+    font-weight: bold;
+}
+tw-passage tw-link:hover, #menu tw-link:hover, tw-dialog-links tw-link:hover {
+    color: var(--grey);
+    text-decoration: underline;
+}
+
+tw-dialog-links tw-link {
+    border: unset;
+}
+
+/* 
+    This stylesheet doesn't differenciate betwee regular and cycling links, but if you want to, you can do so by targetting these elements: 
+	> tw-expression[name="cycling-link"] tw-link
+	> tw-expression[name="seq-link"] tw-link
+*/
+    /* Input, Textarea, Dropdown */
+tw-story input[type="text"], tw-story textarea, tw-story select {
+  background-color: var(--bg);
+  color: var(--text);
+  border: 1px dashed var(--text);
+
+}
+tw-story textarea {
+  resize: both;
+}
+tw-story select {
+  	padding: .34em .4em;
+}
+tw-story input:hover, tw-story input:focus, tw-story textarea:hover, tw-story textarea:focus, tw-story select:hover, tw-story select:focus {
+  background: var(--light) !important;
+  border: 1px solid var(--text) !important;
+}
+
+/***************************
+    TEXT STYLING
+***************************/
+    /* Headings */
+    /* Note: these are examples of what can be done, you don't have to keep them. */
+h1, h2, h3, h4, h5, h6 {font-family: 'Caveat', cursive;}
+h1 {
+    text-align: center;
+    font-size: 500%;
+    text-transform: uppercase;
+}
+h2 {
+    text-align: right;
+    font-size: 150%;
+}
+h3 {
+    font-size: 125%;
+    font-weight: normal;
+    text-decoration: underline overline dotted 1px;
+    margin-left: 3em;
+}
+h4 {
+    text-decoration: underline;
+    font-weight: normal;
+    margin-left: 2em;
+}
+h5 {
+    font-size: 90%;
+    text-transform: lowercase;
+    margin-left: 1em;
+}
+h6 {
+    text-transform: lowercase;
+    text-shadow: 0px 0px 1px var(--grey);
+}
+
+    /* Lists */
+tw-passage ul {
+    list-style: none;
+    text-align: left;
+}
+tw-passage ul li::before {
+    content: "∼ ";
+    font-weight: bold;
+}
+tw-passage ul li tw-link::before {
+    content: none;
+}
+
+    /* Other Stuff */
+.choice {
+    background-color: rgb(247, 240, 220);
+    border: 1px dotted rgba(13, 9, 31, 0.805);
+    width: fit-content;
+    padding: 1em;
+    text-align: center;
+}
+
+.enchantment-button tw-link {
+    cursor: not-allowed;
+}
+
+
+/***************************
+    SPECIAL PAGES
+***************************/
+    /* Title and End Pages Formatting */
+tw-story[tags="title"] {
+    height: fit-content;
+    position: absolute;
+    margin: auto;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+}
+[tags="title"] tw-passage {
+    display: block;
+    text-align: center;
+    height: auto;
+    padding: 0;
+    margin: auto;
+    text-transform: uppercase;
+}
+[tags="title"] tw-footer {
+    display: none;
+}
+
+    /* Credits Page */
+[tags="credits"] tw-passage tw-link::after, [tags="credits"] tw-passage tw-link::before {
+    content: unset;
+}
+
+/***************************
+    MOBILE SIZING
+***************************/
+@media screen and (max-width: 770px) {
+    tw-story {
+        width: calc(100vw - 4em);
+        margin: 1em auto;
+        padding: 2em 1em;
+    }
+}
+
+@media screen and (max-width: 435px) {
+    tw-story {
+        padding-bottom: 0.5em;
+        max-height: calc(100vh - 5em);
+    }
+    tw-footer {
+        flex-direction: column;
+        align-items: center;
+        padding: 0.2em 0 0 0;
+    }
+}
